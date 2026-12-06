@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sabor & Arte | Restaurante</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    
+<header class="header">
+
+    <div class="logo">
+        <h1>Sabor <span>&</span> Arte</h1>
+    </div>
+
+    <nav class="navbar" id="navbar">
+
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#nosotros">Nosotros</a>
+<a href="#menu">Menú</a>
+<a href="#horarios">Horarios</a>
+<a href="#ubicacion">Ubicación</a>
+<a href="#contacto">Reservas</a>
+        <a href="#contacto" class="nav-button">
+            Reservar mesa
+        </a>
+
+    </nav>
+
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+    >
+        ☰
+    </button>
+
+</header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenido a Sabor & Arte</h2>
+            <p>Disfruta de una experiencia gastronómica única.</p>
+            <button>Ver nuestro menú</button>
+        </section>
+
+       
+<!-- =================================
+     SECCIÓN NOSOTROS
+================================= -->
+
+<section id="nosotros" class="about-section">
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img
+                src="img/restaurante.jpg"
+                alt="Interior del restaurante Sabor & Arte"
+            >
+        </div>
+
+        <div class="about-content">
+
+            <h2>Conoce nuestra historia</h2>
+
+            <p>
+                En Sabor & Arte creemos que cada plato
+                cuenta una historia.
+            </p>
+
+            <p>
+                Somos un restaurante dedicado a ofrecer
+                experiencias gastronómicas únicas,
+                combinando ingredientes frescos,
+                tradición y pasión por la cocina.
+            </p>
+
+            <p>
+                Nuestro compromiso es brindarte
+                calidad, sabor y una atención especial
+                en cada visita.
+            </p>
+
+            <a href="#menu" class="about-button">
+                Conoce nuestro menú
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <section id="menu">
+            <h2>Nuestro menú</h2>
+            <p>Descubre nuestras especialidades.</p>
+        </section>
+
+        
+<section id="menu" class="menu-section">
+
+    <div class="menu-header">
+        <h2>Nuestro menú</h2>
+        <p>Descubre los sabores que tenemos para ti.</p>
+    </div>
+
+    <div class="menu-container">
+
+        <!-- PLATO 1 -->
+        <div class="menu-card">
+            <img
+                src="img/lomo_saltado.jpg"
+                alt="Lomo saltado"
+            >
+
+            <div class="menu-info">
+                <h3>Lomo saltado</h3>
+                <p>Deliciosos trozos de carne con cebolla,
+                tomate y papas fritas.</p>
+                <span class="price">S/ 28.00</span>
+                <button
+    type="button"
+    onclick="pedirWhatsApp('Lomo saltado')">
+    Pedir por WhatsApp
+</button>
+            </div>
+        </div>
+
+        <!-- PLATO 2 -->
+        <div class="menu-card">
+            <img
+                src="img/ceviche.jpg"
+                alt="Ceviche"
+            >
+
+            <div class="menu-info">
+                <h3>Ceviche tradicional</h3>
+                <p>Pescado fresco preparado con limón,
+                cebolla y ají.</p>
+                <span class="price">S/ 32.00</span>
+                <button
+    type="button"
+    onclick="pedirWhatsApp('Ceviche tradicional')">
+    Pedir por WhatsApp
+</button>
+            </div>
+        </div>
+
+        <!-- PLATO 3 -->
+        <div class="menu-card">
+            <img
+                src="img/ensalada.jpg"
+                alt="Ensalada especial"
+            >
+
+            <div class="menu-info">
+                <h3>Ensalada especial</h3>
+                <p>Una combinación fresca de vegetales
+                e ingredientes naturales.</p>
+                <span class="price">S/ 18.00</span>
+                <button
+    type="button"
+    onclick="pedirWhatsApp('Ensalada especial')">
+    Pedir por WhatsApp
+</button>
+            </div>
+        </div>
+
+        <!-- PLATO 4 -->
+        <div class="menu-card">
+            <img
+                src="img/especial.jpg"
+                alt="Plato especial"
+            >
+
+            <div class="menu-info">
+                <h3>Especial de la casa</h3>
+                <p>Una deliciosa preparación especial
+                de nuestro restaurante.</p>
+                <span class="price">S/ 35.00</span>
+                <button
+    type="button"
+    onclick="pedirWhatsApp('Especial de la casa')">
+    Pedir por WhatsApp
+</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     HORARIOS DE ATENCIÓN
+================================= -->
+
+<section id="horarios" class="hours-section">
+
+    <h2>Nuestros horarios</h2>
+
+    <p>Estamos listos para recibirte.</p>
+
+    <div class="hours-container">
+
+        <div class="hour-item">
+            <span>Lunes a viernes</span>
+            <strong>12:00 p. m. - 10:00 p. m.</strong>
+        </div>
+
+        <div class="hour-item">
+            <span>Sábados</span>
+            <strong>12:00 p. m. - 11:00 p. m.</strong>
+        </div>
+
+        <div class="hour-item">
+            <span>Domingos</span>
+            <strong>12:00 p. m. - 9:00 p. m.</strong>
+        </div>
+
+    </div>
+
+</section>
+
+    
+<!-- =================================
+     SECCIÓN DE RESERVACIONES
+================================= -->
+
+<section id="contacto" class="reservation-section">
+
+    <div class="reservation-header">
+        <h2>Reserva tu mesa</h2>
+        <p>Disfruta de una experiencia gastronómica única.</p>
+    </div>
+
+    <div class="reservation-container">
+
+        <form id="reservation-form">
+
+            <!-- NOMBRE -->
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Ingresa tu nombre"
+                    required
+                    minlength="3"
+                >
+            </div>
+
+            <!-- TELEFONO -->
+            <div class="form-group">
+                <label for="telefono">Número de teléfono</label>
+
+                <input
+                    type="tel"
+                    id="telefono"
+                    name="telefono"
+                    placeholder="Ejemplo: 987654321"
+                    pattern="[0-9]{9}"
+                    maxlength="9"
+                    required
+                >
+            </div>
+
+            <!-- FECHA -->
+            <div class="form-group">
+                <label for="fecha">Fecha de reserva</label>
+
+                <input
+                    type="date"
+                    id="fecha"
+                    name="fecha"
+                    required
+                >
+            </div>
+
+            <!-- HORA -->
+            <div class="form-group">
+                <label for="hora">Hora de reserva</label>
+
+                <select id="hora" name="hora" required>
+                    <option value="">Selecciona una hora</option>
+                    <option value="12:00">12:00 p. m.</option>
+                    <option value="13:00">1:00 p. m.</option>
+                    <option value="14:00">2:00 p. m.</option>
+                    <option value="19:00">7:00 p. m.</option>
+                    <option value="20:00">8:00 p. m.</option>
+                    <option value="21:00">9:00 p. m.</option>
+                </select>
+            </div>
+
+            <!-- PERSONAS -->
+            <div class="form-group">
+                <label for="personas">Número de personas</label>
+
+                <select id="personas" name="personas" required>
+                    <option value="">Selecciona</option>
+                    <option value="1">1 persona</option>
+                    <option value="2">2 personas</option>
+                    <option value="3">3 personas</option>
+                    <option value="4">4 personas</option>
+                    <option value="5">5 personas</option>
+                    <option value="6">6 personas</option>
+                    <option value="7">7 personas</option>
+                    <option value="8">8 personas</option>
+                </select>
+            </div>
+
+            <!-- BOTON -->
+            <button type="submit" class="reservation-button">
+                Solicitar reservación
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     UBICACIÓN Y CONTACTO
+================================= -->
+
+<section id="ubicacion" class="location-section">
+
+    <h2>Visítanos</h2>
+
+    <p>Será un placer recibirte en Sabor & Arte.</p>
+
+    <div class="location-container">
+
+        <div class="location-card">
+            <h3>📍 Dirección</h3>
+            <p>Agrega aquí la dirección del restaurante.</p>
+        </div>
+
+        <div class="location-card">
+            <h3>📞 Teléfono</h3>
+            <p>Agrega aquí el teléfono del restaurante.</p>
+        </div>
+
+        <div class="location-card">
+            <h3>✉️ Correo electrónico</h3>
+            <p>contacto@turestaurante.com</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+   
+<!-- =================================
+     PIE DE PÁGINA
+================================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Sabor <span>&</span> Arte</h2>
+
+            <p>
+                Una experiencia gastronómica
+                que merece ser disfrutada.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Enlaces rápidos</h3>
+
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#menu">Menú</a>
+            <a href="#contacto">Reservaciones</a>
+        </div>
+
+        <div class="footer-social">
+            <h3>Síguenos</h3>
+
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               rel="noopener noreferrer">Facebook</a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">Instagram</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 Sabor & Arte.
+            Todos los derechos reservados.
+        </p>
+    </div>
+
+</footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
